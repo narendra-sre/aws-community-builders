@@ -1,0 +1,33 @@
+{
+    "Volumes": [
+        {
+            "AvailabilityZoneId": "aps2-az2",
+            "Iops": 100,
+            "VolumeType": "gp2",
+            "MultiAttachEnabled": false,
+            "Operator": {
+                "Managed": false,
+                "HiddenByDefault": false
+            },
+            "VolumeId": "vol-0923e8f2e687e5a4a",
+            "Size": 2,
+            "SnapshotId": "snap-03d5538500f978a1f",
+            "AvailabilityZone": "ap-south-2b",
+            "State": "in-use",
+            "CreateTime": "2026-11-28T14:21:26.274000+00:00",
+            "Attachments": [
+                {
+                    "DeleteOnTermination": false,
+                    "EbsCardIndex": 0,
+                    "VolumeId": "vol-0923e8f2e687e5a4a",
+                    "InstanceId": "i-0524a03f50cbc71ee",
+                    "Device": "/dev/sdg",
+                    "State": "attached",
+                    "AttachTime": "2026-11-28T14:24:06+00:00"
+                }
+            ],
+            "Encrypted": true,
+            "KmsKeyId": "arn:aws:kms:ap-south-2:123456789:key/420afbf2-7ca8-46c0-817e-8419a1afd6a2"
+        }
+    ]
+}

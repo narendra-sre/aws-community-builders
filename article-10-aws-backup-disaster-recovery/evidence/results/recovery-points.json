@@ -1,0 +1,29 @@
+{
+    "RecoveryPoints": [
+        {
+            "RecoveryPointArn": "arn:aws:ec2:ap-south-2::snapshot/snap-03d5538500f978a1f",
+            "BackupVaultName": "article-10-backup-vault",
+            "BackupVaultArn": "arn:aws:backup:ap-south-2:123456789:backup-vault:article-10-backup-vault",
+            "ResourceArn": "arn:aws:ec2:ap-south-2:123456789:volume/vol-05c1d59806aa0bfae",
+            "ResourceType": "EBS",
+            "IamRoleArn": "arn:aws:iam::123456789:role/article-10-aws-backup-role",
+            "Status": "COMPLETED",
+            "CreationDate": "2026-11-28T14:16:51.367000+00:00",
+            "InitiationDate": "2026-11-28T14:16:51.611000+00:00",
+            "CompletionDate": "2026-11-28T14:17:52.785000+00:00",
+            "BackupSizeInBytes": 2147483648,
+            "CalculatedLifecycle": {
+                "DeleteAt": "2026-12-05T14:16:51.367000+00:00"
+            },
+            "Lifecycle": {
+                "DeleteAfterDays": 7
+            },
+            "EncryptionKeyArn": "arn:aws:kms:ap-south-2:123456789:key/420afbf2-7ca8-46c0-817e-8419a1afd6a2",
+            "IsEncrypted": true,
+            "LastRestoreTime": "2026-11-28T14:22:26.524000+00:00",
+            "IsParent": false,
+            "ResourceName": "article-10-backup-demo-data",
+            "VaultType": "BACKUP_VAULT"
+        }
+    ]
+}

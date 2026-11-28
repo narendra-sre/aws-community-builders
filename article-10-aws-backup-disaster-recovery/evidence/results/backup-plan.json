@@ -1,0 +1,25 @@
+{
+    "BackupPlan": {
+        "BackupPlanName": "article-10-daily-ebs-backup",
+        "Rules": [
+            {
+                "RuleName": "daily-ebs-backup",
+                "TargetBackupVaultName": "article-10-backup-vault",
+                "ScheduleExpression": "cron(0 1 * * ? *)",
+                "StartWindowMinutes": 60,
+                "CompletionWindowMinutes": 180,
+                "Lifecycle": {
+                    "DeleteAfterDays": 7
+                },
+                "RuleId": "33b7cee8-b856-4cd3-8765-931314b6daad",
+                "EnableContinuousBackup": false,
+                "ScheduleExpressionTimezone": "Etc/UTC"
+            }
+        ]
+    },
+    "BackupPlanId": "505437ad-3643-4d81-9413-da29c61a4b59",
+    "BackupPlanArn": "arn:aws:backup:ap-south-2:123456789:backup-plan:505437ad-3643-4d81-9413-da29c61a4b59",
+    "VersionId": "ODRiMzQ1NTUtYjM1YS00NjE4LTk1OWUtYTk0YjZiZjI1MTgx",
+    "CreatorRequestId": "bc7a302d-f25b-4fb2-8945-a25aa65d0c4d",
+    "CreationDate": "2026-11-28T14:09:52.427000+00:00"
+}

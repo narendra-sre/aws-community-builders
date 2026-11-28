@@ -1,0 +1,18 @@
+{
+    "AccountId": "123456789",
+    "RestoreJobId": "a24c64cb-adaa-4fba-8c0d-cef1a188f2a9",
+    "RecoveryPointArn": "arn:aws:ec2:ap-south-2::snapshot/snap-03d5538500f978a1f",
+    "SourceResourceArn": "arn:aws:ec2:ap-south-2:123456789:volume/vol-05c1d59806aa0bfae",
+    "BackupVaultArn": "arn:aws:backup:ap-south-2:123456789:backup-vault:article-10-backup-vault",
+    "CreationDate": "2026-11-28T14:21:10.830000+00:00",
+    "CompletionDate": "2026-11-28T14:22:26.524000+00:00",
+    "Status": "COMPLETED",
+    "PercentDone": "100.00%",
+    "BackupSizeInBytes": 2147483648,
+    "IamRoleArn": "arn:aws:iam::123456789:role/article-10-aws-backup-role",
+    "CreatedResourceArn": "arn:aws:ec2:ap-south-2:123456789:volume/vol-0923e8f2e687e5a4a",
+    "ResourceType": "EBS",
+    "RecoveryPointCreationDate": "2026-11-28T14:16:51.367000+00:00",
+    "CreatedBy": {},
+    "IsParent": false
+}

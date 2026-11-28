@@ -1,0 +1,25 @@
+{
+    "AccountId": "123456789",
+    "BackupJobId": "2462cb33-a8e3-400a-9b49-fb4ff2e46b40",
+    "BackupVaultName": "article-10-backup-vault",
+    "RecoveryPointLifecycle": {
+        "DeleteAfterDays": 7
+    },
+    "BackupVaultArn": "arn:aws:backup:ap-south-2:123456789:backup-vault:article-10-backup-vault",
+    "RecoveryPointArn": "arn:aws:ec2:ap-south-2::snapshot/snap-03d5538500f978a1f",
+    "IsEncrypted": false,
+    "ResourceArn": "arn:aws:ec2:ap-south-2:123456789:volume/vol-05c1d59806aa0bfae",
+    "CreationDate": "2026-11-28T14:16:51.367000+00:00",
+    "CompletionDate": "2026-11-28T14:17:52.785000+00:00",
+    "State": "COMPLETED",
+    "PercentDone": "100.0",
+    "BackupSizeInBytes": 2147483648,
+    "IamRoleArn": "arn:aws:iam::123456789:role/article-10-aws-backup-role",
+    "ResourceType": "EBS",
+    "BytesTransferred": 0,
+    "StartBy": "2026-11-28T22:16:51.367000+00:00",
+    "IsParent": false,
+    "ResourceName": "article-10-backup-demo-data",
+    "InitiationDate": "2026-11-28T14:16:51.611000+00:00",
+    "MessageCategory": "SUCCESS"
+}
