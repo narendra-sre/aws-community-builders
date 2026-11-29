@@ -1,0 +1,117 @@
+{
+    "MetricAlarms": [
+        {
+            "AlarmName": "article-11-cpu-high",
+            "AlarmArn": "arn:aws:cloudwatch:ap-south-2:1234567890:alarm:article-11-cpu-high",
+            "AlarmDescription": "EC2 CPU utilization is above the configured threshold.",
+            "AlarmConfigurationUpdatedTimestamp": "2026-11-29T07:19:47.175000+00:00",
+            "ActionsEnabled": true,
+            "OKActions": [
+                "arn:aws:sns:ap-south-2:1234567890:article-11-alarms"
+            ],
+            "AlarmActions": [
+                "arn:aws:sns:ap-south-2:1234567890:article-11-alarms"
+            ],
+            "InsufficientDataActions": [],
+            "StateValue": "OK",
+            "StateReason": "Threshold Crossed: 1 datapoint [0.0027507670429692 (29/11/26 07:16:00)] was not greater than or equal to the threshold (70.0) and 1 missing datapoint was treated as [NonBreaching].",
+            "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-11-29T07:21:22.974+0000\",\"startDate\":\"2026-11-29T07:16:00.000+0000\",\"statistic\":\"Average\",\"period\":300,\"recentDatapoints\":[0.0027507670429692],\"threshold\":70.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-11-29T07:16:00.000+0000\",\"sampleCount\":1.0,\"value\":0.0027507670429692}]}",
+            "StateUpdatedTimestamp": "2026-11-29T07:21:22.977000+00:00",
+            "MetricName": "CPUUtilization",
+            "Namespace": "AWS/EC2",
+            "Statistic": "Average",
+            "Dimensions": [
+                {
+                    "Name": "InstanceId",
+                    "Value": "i-00257bac706bc50a5"
+                }
+            ],
+            "Period": 300,
+            "EvaluationPeriods": 2,
+            "Threshold": 70.0,
+            "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+            "TreatMissingData": "notBreaching",
+            "StateTransitionedTimestamp": "2026-11-29T07:21:22.977000+00:00"
+        },
+        {
+            "AlarmName": "article-11-disk-high",
+            "AlarmArn": "arn:aws:cloudwatch:ap-south-2:1234567890:alarm:article-11-disk-high",
+            "AlarmDescription": "CloudWatch Agent root filesystem usage is above threshold.",
+            "AlarmConfigurationUpdatedTimestamp": "2026-11-29T07:19:47.281000+00:00",
+            "ActionsEnabled": true,
+            "OKActions": [
+                "arn:aws:sns:ap-south-2:1234567890:article-11-alarms"
+            ],
+            "AlarmActions": [
+                "arn:aws:sns:ap-south-2:1234567890:article-11-alarms"
+            ],
+            "InsufficientDataActions": [],
+            "StateValue": "OK",
+            "StateReason": "Threshold Crossed: no datapoints were received for 2 periods and 2 missing datapoints were treated as [NonBreaching].",
+            "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-11-29T07:20:40.080+0000\",\"statistic\":\"Average\",\"period\":300,\"recentDatapoints\":[],\"threshold\":80.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-11-29T07:15:00.000+0000\"}]}",
+            "StateUpdatedTimestamp": "2026-11-29T07:20:40.083000+00:00",
+            "MetricName": "disk_used_percent",
+            "Namespace": "CWAgent",
+            "Statistic": "Average",
+            "Dimensions": [
+                {
+                    "Name": "path",
+                    "Value": "/"
+                },
+                {
+                    "Name": "device",
+                    "Value": "nvme0n1p1"
+                },
+                {
+                    "Name": "InstanceId",
+                    "Value": "i-00257bac706bc50a5"
+                },
+                {
+                    "Name": "fstype",
+                    "Value": "xfs"
+                }
+            ],
+            "Period": 300,
+            "EvaluationPeriods": 2,
+            "Threshold": 80.0,
+            "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+            "TreatMissingData": "notBreaching",
+            "StateTransitionedTimestamp": "2026-11-29T07:20:40.083000+00:00"
+        },
+        {
+            "AlarmName": "article-11-memory-high",
+            "AlarmArn": "arn:aws:cloudwatch:ap-south-2:1234567890:alarm:article-11-memory-high",
+            "AlarmDescription": "CloudWatch Agent memory used percentage is above threshold.",
+            "AlarmConfigurationUpdatedTimestamp": "2026-11-29T07:19:47.390000+00:00",
+            "ActionsEnabled": true,
+            "OKActions": [
+                "arn:aws:sns:ap-south-2:1234567890:article-11-alarms"
+            ],
+            "AlarmActions": [
+                "arn:aws:sns:ap-south-2:1234567890:article-11-alarms"
+            ],
+            "InsufficientDataActions": [],
+            "StateValue": "OK",
+            "StateReason": "Threshold Crossed: no datapoints were received for 2 periods and 2 missing datapoints were treated as [NonBreaching].",
+            "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-11-29T07:20:02.835+0000\",\"statistic\":\"Average\",\"period\":300,\"recentDatapoints\":[],\"threshold\":80.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-11-29T07:15:00.000+0000\"}]}",
+            "StateUpdatedTimestamp": "2026-11-29T07:20:02.838000+00:00",
+            "MetricName": "mem_used_percent",
+            "Namespace": "CWAgent",
+            "Statistic": "Average",
+            "Dimensions": [
+                {
+                    "Name": "InstanceId",
+                    "Value": "i-00257bac706bc50a5"
+                }
+            ],
+            "Period": 300,
+            "EvaluationPeriods": 2,
+            "Threshold": 80.0,
+            "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+            "TreatMissingData": "notBreaching",
+            "StateTransitionedTimestamp": "2026-11-29T07:20:02.838000+00:00"
+        }
+    ],
+    "CompositeAlarms": [],
+    "LogAlarms": []
+}

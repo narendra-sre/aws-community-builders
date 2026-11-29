@@ -1,0 +1,7 @@
+{
+    "Topics": [
+        {
+            "TopicArn": "arn:aws:sns:ap-south-2:1234567890:article-11-alarms"
+        }
+    ]
+}

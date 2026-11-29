@@ -1,0 +1,14 @@
+{
+    "logStreams": [
+        {
+            "logStreamName": "i-00257bac706bc50a5/application",
+            "creationTime": 1795938255191,
+            "firstEventTimestamp": 1795938250121,
+            "lastEventTimestamp": 1795938254380,
+            "lastIngestionTime": 1795938255390,
+            "uploadSequenceToken": "49********75256413498675754098200313851952873",
+            "arn": "arn:aws:logs:ap-south-2:1234567890:log-group:/article-11/ec2/system:log-stream:i-00257bac706bc50a5/application",
+            "storedBytes": 0
+        }
+    ]
+}

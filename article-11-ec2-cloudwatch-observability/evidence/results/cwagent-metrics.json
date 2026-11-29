@@ -1,0 +1,36 @@
+{
+    "Metrics": [
+        {
+            "Namespace": "CWAgent",
+            "MetricName": "disk_used_percent",
+            "Dimensions": [
+                {
+                    "Name": "path",
+                    "Value": "/"
+                },
+                {
+                    "Name": "InstanceId",
+                    "Value": "i-00257bac706bc50a5"
+                },
+                {
+                    "Name": "device",
+                    "Value": "nvme0n1p1"
+                },
+                {
+                    "Name": "fstype",
+                    "Value": "xfs"
+                }
+            ]
+        },
+        {
+            "Namespace": "CWAgent",
+            "MetricName": "mem_used_percent",
+            "Dimensions": [
+                {
+                    "Name": "InstanceId",
+                    "Value": "i-00257bac706bc50a5"
+                }
+            ]
+        }
+    ]
+}
